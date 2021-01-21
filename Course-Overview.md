@@ -1,1 +1,1 @@
-![](https://github.com/lalessan/comsocsci2021/blob/master/files/calendar.pdf)
+![](https://github.com/lalessan/comsocsci2021/blob/master/files/calendar.png)
