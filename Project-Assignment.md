@@ -55,8 +55,8 @@ The website should be self-contained and tell the story of your dataset without 
 
 The notebook should contain your analysis and code. Please structure it into the following 4 sections
 
-Motivation
-1. What is your dataset?
+1. Motivation
+    * What is your dataset?
     * Why did you choose this/these particular dataset(s)?
     * What was your goal for the end user's experience?
 2. Basic stats. Let's understand the dataset better
@@ -69,3 +69,9 @@ Motivation
 4. Discussion. Think critically about your creation
     * What went well?,
     * What is still missing? What could be improved?, Why?
+
+### Some additional notes:
+Make sure that you use references when they're needed and follow academic standards.
+
+_I imagine Part 3: Tools, theory and analysis as the central part of the assignment, where you basically go through the steps in the analysis._ 
+
