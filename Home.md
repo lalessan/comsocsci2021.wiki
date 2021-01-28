@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 ## Exercises
 
-[Before week 1](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Before_week_1.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file here on Github, but the videos won't display properly
+[Before week 1](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Before_week_1.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file [here](https://github.com/lalessan/comsocsci2021/blob/master/lectures/Before_week_1.ipynb) on Github, but the videos won't display properly
 
 Week 1: Introduction. This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. We also have some fun with the Twitter API. In case the link below doesn't work, you can also see the file here on github, but the videos won't display properly.
 
