@@ -13,7 +13,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 
 ### Formalia regarding Assignments 1 & 2
-_We will be grading your .ipynb file, it should be uploaded via DTU Learn
+I will be grading your .ipynb file, which should be uploaded via DTU Learn
 
 For the delivery:
 
@@ -23,7 +23,7 @@ For the delivery:
 
 > double check that your file renders correctly once you've uploaded it (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 
-* To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
+* To help me navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritise material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Do not solve all exercises in a single code cell. Split your code according to the questions
