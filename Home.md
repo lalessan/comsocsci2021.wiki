@@ -10,7 +10,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 1: Introduction]. This week is all about getting started: learning about how the course works, make sure you master Python and Pandas, and learn what is Computational Social Science. We will also start having some fun with data: We will download movie data using the Wikipedia API and analyse it. In case the link below doesn't work, you can also see the file [here]() on Github, but the videos won't display properly.
 
- * __Reading__: [Bit by Bit, sections 2.1 to 2.3](https://www.bitbybitbook.com/en/1st-ed/observing-behavior/observing-intro/) Read sections 2.1 and 2.3, then skim through section 2.3. The idea is for you to understand in general terms, advantages and challenges of large observational datasets (a.k.a. Big Data).
+ * __Reading__: [Bit by Bit, sections 2.1 to 2.3](https://www.bitbybitbook.com/en/1st-ed/observing-behavior/observing-intro/) Read sections 2.1 and 2.3, then skim through section 2.3. The idea is for you to understand, in general terms, advantages and challenges of large observational datasets (a.k.a. Big Data).
 Week 2: Networks I. 
 
 Week 3: Networks II. 
