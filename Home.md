@@ -8,10 +8,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Before week 1](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Before_week_1.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file [here](https://github.com/lalessan/comsocsci2021/blob/master/lectures/Before_week_1.ipynb) on Github, but the videos won't display properly
 
-Week 1: Introduction. This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. We also have some fun with the Twitter API. In case the link below doesn't work, you can also see the file here on github, but the videos won't display properly.
+[Week 1: Introduction]. This week is all about getting started: learning about how the course works, make sure you master Python and Pandas, and learn what is Computational Social Science. We will also start having some fun with data: We will download movie data using the Wikipedia API and analyse it. In case the link below doesn't work, you can also see the file [here]() on Github, but the videos won't display properly.
 
-Reading: Read through chapter 1 of Mining the Social Web, 2nd Edition (MTSW2e) by Matthew A. Russell. We will focus on content up to page 29, so you can skim the rest. The first chapter of the book (which is all we'll use this semester) is available for free. You can get it here.
-
+** __Reading__:[Bit by Bit, sections 2.1 to 2.3](https://www.bitbybitbook.com/en/1st-ed/observing-behavior/observing-intro/) Read sections 2.1 and 2.3, then skim through section 2.3. The idea is for you to understand in general terms, advantages and challenges of large observational datasets (a.k.a. Big Data).
 Week 2: Networks I. 
 
 Week 3: Networks II. 
