@@ -13,7 +13,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 
 ### Formalia regarding Assignments 1 & 2
-I will be grading your .ipynb file, which should be uploaded via DTU Learn
+I will be grading your .ipynb file, which should be uploaded via DTU Learn.
 
 For the delivery:
 
