@@ -11,3 +11,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
 [Week 1: Introduction](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week1.ipynb). This week is all about getting started: learning about how the course works, make sure you master Python and Pandas, and learn what is Computational Social Science. We will also start having some fun with data: We will download data using the Reddit API and analyse it. In case the link below doesn't work, you can also see the file [here]() on Github, but the videos won't display properly.
 
  * __Reading__: [Bit by Bit, sections 2.1 to 2.3](https://www.bitbybitbook.com/en/1st-ed/observing-behavior/observing-intro/) Read sections 2.1 and 2.3, then skim through section 2.3. The idea is for you to understand, in general terms, advantages and challenges of large observational datasets (a.k.a. Big Data) for social studies.
+
+[Week 2: Intro to Data Visualisation](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week2.ipynb). This week we will learn the basics of Data Visualisation, first by reading and listening to some theory, then with some practical exercises. We will use exploratory data visualisation to figure out how Redditors engaged in discussions around GME throughout last year, and get some understanding of how the online discussion related to changes in the stock price. 
+
+ * __Reading__: > [Sections 2, 3.2, 5 and 7 of the data visualization book](https://clauswilke.com/dataviz/directory-of-visualizations.html)
+
