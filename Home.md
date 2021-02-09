@@ -14,5 +14,5 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 2: Intro to Data Visualisation](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week2.ipynb). This week we will learn the basics of Data Visualisation, first by reading and listening to some theory, then with some practical exercises. We will use exploratory data visualisation to figure out how Redditors engaged in discussions around GME throughout last year, and get some understanding of how the online discussion related to changes in the stock price. 
 
- * __Reading__: > [Sections 2, 3.2, 5 and 7 of the data visualization book](https://clauswilke.com/dataviz/directory-of-visualizations.html)
+ * __Reading__: [Sections 2, 3.2, 5 and 7 of the data visualization book](https://clauswilke.com/dataviz/directory-of-visualizations.html)
 
