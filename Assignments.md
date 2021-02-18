@@ -9,7 +9,7 @@
     * _Due_: Monday, March 29th, 23:55
 
 ## Assignments 
-The lectures in this class run over 8 weeks. Each week, we will post a number of exercises. After a set of lectures, we will post an assignment. The assignment is a subset of the exercises. This means that, if you solve the exercises each week, the assignments will be easy. 
+The lectures in this class run over 8 weeks. Each week, we will post a number of exercises. After a set of lectures, I will post an assignment. The assignment is a subset of the exercises. This means that, if you solve the exercises each week, the assignments will be easy. 
 
 
 ### Formalia regarding Assignments 1 & 2
@@ -24,7 +24,7 @@ For the delivery:
 > double check that your file renders correctly once you've uploaded it (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 
 * To help me navigate the Notebook, it's a good idea to repeat the question you're answering.
-* Try to control the length of your notebook. While grading, we look at how you prioritise material and express yourself clearly and succinctly.
+* Try to control the length of your notebook. While grading, I look at how you prioritise material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Do not solve all exercises in a single code cell. Split your code according to the questions
 * The notebook is designed to contain your code, so do include it. But do keep it short & neat (minimize long outputs, etc)
