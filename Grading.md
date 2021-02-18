@@ -3,8 +3,11 @@ The grade is a holistic evaluation of your work in the entire course, but as a r
 The grade comes together from the numerical evaluation of each sub-assignment. The meaning of the numbers are:
 
 > 0 = indicates insufficient 
-> 1 = indicates sufficient (minimum criterion) 
+
+> 1 = indicates sufficient (minimum criterion)
+
 > 2 = indicates good 
+
 > 3 = indicates excellent 
 
 Note that these numbers are intended as feedback. There is no trivial mapping between the standard danish grading scale and the feedback provided as part of the class.
