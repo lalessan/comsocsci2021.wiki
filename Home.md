@@ -16,5 +16,11 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
  * __Reading__: [Sections 2, 3.2, 5 and 7 of the data visualization book](https://clauswilke.com/dataviz/directory-of-visualizations.html)
 
-[Week 3: Networks](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week3.ipynb).  It's time to learn about networks and how we can use them to understand social systems. We will start from the theory. There will be some video lectures + some reading, where we'll answer some important questions, such as "Why would anyone care about networks" and "How can you use Python to study networks". Then, we will put the learning into practice. We will build the social network of redditors talking about GME on r\wallstreetbets and run some initial analyses.
+[Week 3: Networks I ](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week3.ipynb).  It's time to learn about networks and how we can use them to understand social systems. We will start from the theory. There will be some video lectures + some reading, where we'll answer some important questions, such as "Why would anyone care about networks" and "How can you use Python to study networks". Then, we will put the learning into practice. We will build the social network of redditors talking about GME on r\wallstreetbets and run some initial analyses.
  * __Reading__: [Chapters 1 and 2 of the Network Science book](http://networksciencebook.com/chapter/1)
+
+
+
+[Week 4: Networks II ].  
+
+ * __Reading__: [Chapter 3 of the Network Science book](http://networksciencebook.com/chapter/3).  The most important sections are 3.1 to 3.4 and 3.8 to 3.10, so focus on that.
