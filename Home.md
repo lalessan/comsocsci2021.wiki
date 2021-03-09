@@ -35,7 +35,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
  * __Reading__: [Chapter 1 (sections 1.1 to 1.3) and Chapter 2 (sections 2.1 to 2.4) of the Natural Language Processing with Python (NLPP) book](http://www.nltk.org/book/).
 
-[Week 6: NLTK II.](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week6.ipynb). Let's get real and work with some language/text. We will go through the dreaded chapter 3 of NLPP, talk about TF-IDF as a way to summarise what is important about a document. And finally, we will apply what we learnt to the r/wallstreetbets data. 
+[Week 6: NLTK II.](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week6.ipynb). Let's get real and work with some language/text. We will go through the dreaded chapter 3 of NLPP, talk about TF-IDF as a way to summarise what is important about a document. And finally, we will work with the text from the r/wallstreetbets submissions. 
 
 * __Reading I__: [NLPP](http://www.nltk.org/book/) Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc.
 
