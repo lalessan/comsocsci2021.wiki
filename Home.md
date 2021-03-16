@@ -41,4 +41,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * __Reading II__: Check out the wikipedia page for [TF-IDF](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
 
+[Week 6: NLTK III.](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week7.ipynb). We continue to work language/text. First, we will learn about Sentiment Analysis, and how do we figure out if a text express positive or negative sentiments. We will then apply Sentiment Analysis to study opinions in r/wallstreetbets over time.
+
+* __Reading__: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) There is not much reading this week. In the class, we will use material from the paper linked here. I suggest you to skim through it, especially the abstract and figures. You don't have to read it all.
 
