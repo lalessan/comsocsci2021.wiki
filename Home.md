@@ -47,4 +47,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 8: Networks III.]
 
- * __Reading__: [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9). 
+ * __Reading__: [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9) (You can skip 9.3 and 9.5). 
