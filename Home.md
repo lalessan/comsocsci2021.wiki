@@ -45,6 +45,6 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * __Reading__: There is not much to read this week. In the class, we will use material from [this paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752), titled _Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics and Twitter_. I suggest you to skim through it, especially the abstract and figures. You don't have to read it all.
 
-[Week 8: Networks III.]
+[Week 8: Networks III.](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/lectures/Week8.ipynb). We will now go back to networks. This week, we will learn about Community Detection, which is a way to discover structures of highly interconnected nodes in a network. There will be some theory and then some exercises, just as usual :) 
 
  * __Reading__: [Chapter 9 of the Network Science book](http://networksciencebook.com/chapter/9) (You can skip 9.3 and 9.5). 
