@@ -8,6 +8,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 ## Assignments
 
 [Assignment 1](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/assignments/Assignment1.ipynb)
+
 [Assignment 2](https://nbviewer.jupyter.org/github/lalessan/comsocsci2021/blob/master/assignments/Assignment2.ipynb)
 
 ## Exercises
