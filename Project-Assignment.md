@@ -73,6 +73,7 @@ The notebook should contain your analysis and code. Please structure it into the
 
 ### Some additional notes:
 Make sure that you use references when they're needed and follow academic standards.
+Please write down in the explainer notebook how each individual member of the group contributed to the project. E.g.: Student A downloaded and preprocessed the data, Student X performed the network analysis, Student Y performed the text analysis, all members of the group created the website and the explainer notebook.
 
 _I imagine Part 3: Tools, theory and analysis as the central part of the assignment, where you basically go through the steps in the analysis._ 
 
