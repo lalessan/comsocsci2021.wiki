@@ -14,7 +14,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 ### Formalia regarding Assignments 1 & 2
 I will be grading your .ipynb file, which should be uploaded via DTU Learn. 
-** In the first cell, your Jupyter notebook must include a link to a git repository in which the commit history of the individual members of the group can be assessed **
+**In the first cell, your Jupyter notebook must include a link to a git repository in which the commit history of the individual members of the group can be assessed**
 
 
 For the delivery:
